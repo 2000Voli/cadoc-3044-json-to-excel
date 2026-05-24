@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+data/
+outputs/
+*.xlsx
+*.xls
+*.json
+*.zip
+*.log
+*.sanitized.json
